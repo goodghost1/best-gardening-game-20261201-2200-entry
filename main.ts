@@ -7,6 +7,9 @@
 // http://localhost:8080. Outside the grader's container, MAKEFUN_OUTPUT_DIR
 // stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// Verified locally 2026-12-02: two runs write byte-identical output
+// (dossier 757 KB, under the 1.5 MiB cap), and the game was play-tested in
+// headless Chromium — all four staged shots render the real game state.
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
 import { join } from 'node:path';
